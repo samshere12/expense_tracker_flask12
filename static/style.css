@@ -1,0 +1,131 @@
+/* ----- GENERAL LAYOUT ----- */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0a192f; /* Deep navy blue */
+    margin: 0;
+    padding: 0;
+    color: #f1f1e6; /* Warm white text */
+}
+
+.container {
+    width: 420px;
+    margin: 60px auto;
+    background: #112240; /* Slightly lighter navy */
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+    padding: 25px;
+}
+
+/* ----- HEADERS ----- */
+h1 {
+    text-align: center;
+    color: #f8f8ef;
+    letter-spacing: 1px;
+}
+
+h2 {
+    text-align: center;
+    color: #e6f1ff;
+}
+
+/* ----- FORM STYLING ----- */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.form input {
+    padding: 10px;
+    border: 1px solid #334b73;
+    border-radius: 6px;
+    background-color: #1e3a5f; /* Muted light blue */
+    color: #f1f1e6;
+    font-size: 14px;
+    outline: none;
+}
+
+.form input::placeholder {
+    color: #aabedc;
+}
+
+.form input:focus {
+    border-color: #64ffda; /* Aqua accent */
+    box-shadow: 0 0 5px #64ffda;
+}
+
+.form button {
+    padding: 10px;
+    border: none;
+    background-color: #007acc; /* Bright blue accent */
+    color: white;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.form button:hover {
+    background-color: #0094ff;
+}
+
+/* ----- EXPENSE LIST ----- */
+.list {
+    margin-top: 15px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1b2a49;
+    border: 1px solid #334b73;
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.item:hover {
+    background: #223b67;
+}
+
+.title {
+    font-weight: bold;
+    color: #f8f8ef;
+}
+
+.desc {
+    color: #b0c4de;
+    font-size: 13px;
+}
+
+.amount {
+    font-weight: bold;
+    margin-right: 10px;
+    color: #64ffda; /* Aqua color for clarity */
+}
+
+/* ----- DELETE BUTTON ----- */
+.delete-btn {
+    background: #ff4d4d;
+    border: none;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.delete-btn:hover {
+    background: #e04141;
+}
+
+/* ----- NO EXPENSE TEXT ----- */
+.no-expense {
+    text-align: center;
+    color: #aabedc;
+    font-size: 14px;
+    margin-top: 10px;
+}
